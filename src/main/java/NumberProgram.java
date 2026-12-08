@@ -10,15 +10,17 @@ public class NumberProgram {
 
     public static int findResult(int[] values) {
         if (values == null || values.length == 0) {
-            return Integer.MIN_VALUE;
+            throw new IllegalArgumentException("Array must contain at least one value");
         }
 
-        int maximum = values[0];
+        int largest = values[0];
+
         for (int i = 1; i < values.length; i++) {
-            if (values[i] > maximum) {
-                maximum = values[i];
+            if (values[i] > largest) {
+                largest = values[i];
             }
         }
-        return maximum;
+
+        return largest;
     }
 }

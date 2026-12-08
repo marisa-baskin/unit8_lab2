@@ -24,17 +24,18 @@ https://github.com/marisa-baskin/unit8_lab2
 
 ## Iteration 2
 
-What changed:
--
+## What changed:
+- It created a method called findLargest() so I had to modify it to findResult() so that it could run at all. 
+- instead of returning Integer.MIN_VALUE for null or empty arrays, it throws an exception, causing the program to crash
 
-What improved:
--
+## What improved:
+- Nothing
 
-What still failed and why:
--
+## What still failed and why:
+- What was described in "What changed:"
 
-Commit message:
--
+## Commit message:
+- Iteration 2: largest value implementation
 
 ---
 
