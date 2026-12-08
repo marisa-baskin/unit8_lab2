@@ -41,22 +41,27 @@ https://github.com/marisa-baskin/unit8_lab2
 
 ## Iteration 3
 
-Final behavior:
--
+## Final behavior:
+- behaves as intended
 
-What was fixed:
--
+## What was fixed:
+- method returns appropriate response, Integer.MIN_VALUE, if array is null or empty
 
-What you learned:
--
+## What you learned:
+- the more detailed you are with your requests to AI agents, the more likely you'll get a successful/works-as-intended code
 
-Commit message:
--
+## Commit message:
+- Iteration 3: final version passing all tests
 
 ---
 
 ## Final Reflection
 
-- How did AI responses change across prompts?
-- How did testing affect your changes?
-- What did version control help you understand?
+## How did AI responses change across prompts?
+- first prompt nailed the intended program perfectly, second prompt got some details wrong, third prompt fixed the wrong details from the previous prompt
+
+## How did testing affect your changes?
+- for the second prompt, I had to modify the results slightly so it would work for the tests
+
+## What did version control help you understand?
+- it helped me go back and see the differences between the code the AI agent generated between the different prompts
