@@ -41,17 +41,17 @@ https://github.com/marisa-baskin/unit8_lab2
 
 ## Iteration 3
 
-Final behavior:
--
+## Final behavior:
+- behaves as intended
 
-What was fixed:
--
+## What was fixed:
+- method returns appropriate response, Integer.MIN_VALUE, if array is null or empty
 
-What you learned:
--
+## What you learned:
+- the more detailed you are with your requests to AI agents, the more likely you'll get a successful/works-as-intended code
 
-Commit message:
--
+## Commit message:
+- Iteration 3: final version passing all tests
 
 ---
 
