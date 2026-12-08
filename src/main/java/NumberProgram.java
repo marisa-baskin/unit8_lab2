@@ -9,6 +9,16 @@ public class NumberProgram {
     }
 
     public static int findResult(int[] values) {
-        return 0;
+        if (values == null || values.length == 0) {
+            return Integer.MIN_VALUE;
+        }
+
+        int maximum = values[0];
+        for (int i = 1; i < values.length; i++) {
+            if (values[i] > maximum) {
+                maximum = values[i];
+            }
+        }
+        return maximum;
     }
 }

@@ -1,24 +1,24 @@
 # Reflection – AI Number Program Lab
 
 ##  Student Name:
-(Enter your name here)
+Marisa Baskin
 
 ##  GitHub Repository Link:
-(Insert your repository URL here)
+https://github.com/marisa-baskin/unit8_lab2
 
 ## Iteration 1
 
-What the AI code does:
--
+## What the AI code does:
+- It returns the maximum value, or Integer.MIN_VALUE for null or empty arrays.
 
-Tests passed/failed:
--
+## Tests passed/failed:
+- all tests passed
 
-What surprised you:
--
+## What surprised you:
+- Nothing really... AI is amazing
 
-Commit message:
--
+## Commit message:
+- Iteration 1: AI-generated implementation
 
 ---
 
